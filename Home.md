@@ -1,3 +1,3 @@
 Welcome to the OV7670_Cam_Papilio_Pro wiki!
 
-![160x120 OV7670 Color Bars](OV7670_Cam_Papilio_Pro/img/ov7670 Papilio.bmp)
+![OV7670 Color Bars](https://raw.githubusercontent.com/cemiller4/OV7670_Cam_Papilio_Pro/master/img/ov7670%20Papilio.bmp)
